@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Blindness | Research Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: #f7f8fa;
+            margin: 0;
+        }
+        header {
+            background: #263b50;
+            color: white;
+            padding: 55px 10%;
+        }
+        header p {
+            color: #d5e0eb;
+        }
+        main {
+            max-width: 950px;
+            margin: 35px auto;
+            padding: 0 22px;
+        }
+        section {
+            background: white;
+            padding: 25px 30px;
+            margin-bottom: 22px;
+            border-radius: 9px;
+        }
+        h2 {
+            color: #263b50;
+        }
+        .tag {
+            display: inline-block;
+            background: #e8eef4;
+            color: #263b50;
+            padding: 5px 12px;
+            border-radius: 15px;
+            margin: 4px;
+            font-size: 0.85rem;
+        }
+        a {
+            color: #315f86;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <p>RESEARCH PORTFOLIO | EXPERIMENTAL PSYCHOLOGY</p>
+    <h1>Investigating Change Blindness</h1>
+    <p>The Effect of Change Type on Visual Awareness in a Flicker Paradigm</p>
+    <span class="tag">Experimental Research</span>
+    <span class="tag">Visual Cognition</span>
+    <span class="tag">SPSS</span>
+    <span class="tag">ANOVA</span>
+</header>
+
+<main>
+
+<section>
+    <h2>Project Overview</h2>
+    <p>
+        This project investigates change blindness and the factors
+        influencing visual awareness when changes occur in visual scenes.
+        Using a flicker paradigm, the study examines how different
+        categories of change influence participants' ability to detect
+        visual changes.
+    </p>
+</section>
+
+<section>
+    <h2>Research Aim</h2>
+    <p>
+        To investigate whether the type of visual change affects
+        change detection within a flicker paradigm.
+    </p>
+    <p>
+        The study examines three change conditions:
+    </p>
+    <ul>
+        <li>Congruent changes</li>
+        <li>Incongruent changes</li>
+        <li>Within-category changes</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Research Design and Methodology</h2>
+    <p>
+        The study used an experimental flicker paradigm to investigate
+        visual awareness and change detection.
+    </p>
+    <p>
+        Participants were presented with visual stimuli containing
+        changes and their responses were examined across the
+        experimental conditions.
+    </p>
+    <p>
+        <!-- Add confirmed participant numbers, recruitment details,
+        design classification and procedure here. -->
+    </p>
+</section>
+
+<section>
+    <h2>Materials and Research Ethics</h2>
+    <p>
+        Research materials included visual stimuli, participant
+        information and consent documentation, and a debriefing form.
+    </p>
+    <ul>
+        <li>Participant consent form</li>
+        <li>Experimental visual stimuli</li>
+        <li>Participant debrief</li>
+    </ul>
+    <!-- Add links to supporting documents here. -->
+</section>
+
+<section>
+    <h2>Statistical Analysis</h2>
+    <p>
+        Statistical analysis was conducted using IBM SPSS Statistics.
+        The analysis included descriptive statistics and inferential
+        testing to investigate differences between experimental
+        conditions.
+    </p>
+    <ul>
+        <li>Descriptive statistics</li>
+        <li>Mauchly's test of sphericity</li>
+        <li>Tests of within-subjects effects</li>
+        <li>Tests of between-subjects effects, where applicable</li>
+        <li>Pairwise comparisons</li>
+    </ul>
+    <!-- Add confirmed statistical tests and results here. -->
+</section>
+
+<section>
+    <h2>Results and Findings</h2>
+    <p>
+        This section will present the statistical findings and
+        interpretation of the results across the experimental
+        conditions.
+    </p>
+    <!-- Insert verified results, statistics and interpretation. -->
+</section>
+
+<section>
+    <h2>Research Assets</h2>
+    <p>
+        Supporting research materials and statistical outputs
+        will be made available here.
+    </p>
+    <!-- Add links to uploaded PDFs and other supporting materials. -->
+</section>
+
+<section>
+    <h2>Skills Demonstrated</h2>
+    <ul>
+        <li>Experimental research design</li>
+        <li>Quantitative data analysis</li>
+        <li>IBM SPSS Statistics</li>
+        <li>Repeated-measures statistical analysis</li>
+        <li>Interpretation of statistical outputs</li>
+        <li>Research ethics and participant documentation</li>
+        <li>Scientific communication</li>
+    </ul>
+</section>
+
+</main>
+
+<footer>
+    Research Portfolio | Experimental Psychology
+</footer>
+
+</body>
+</html>
