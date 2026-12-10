@@ -112,15 +112,32 @@
       font-weight: 600;
     }
     .button {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
       background: var(--accent);
       color: #fff;
       text-decoration: none;
       font-weight: 600;
-      padding: 0.55rem 1.1rem;
-      border-radius: 4px;
+      padding: 0.7rem 1.3rem;
+      border-radius: 999px;
+      transition: background 0.2s ease;
     }
+    .button svg { width: 1.1rem; height: 1.1rem; transition: transform 0.2s ease; }
     .button:hover { background: var(--accent-dark); color: #fff; }
+    .button:hover svg { transform: translateX(4px); }
+    .button:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 3px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .button.secondary {
+      background: transparent;
+      color: var(--accent-dark);
+      box-shadow: inset 0 0 0 2px var(--accent);
+    }
+    .button.secondary:hover { background: #ece7f2; color: var(--accent-dark); }
+    @media (prefers-reduced-motion: reduce) {
+      .button, .button svg { transition: none; }
+      .button:hover svg { transform: none; }
+    }
 
     /* Skills */
     .skills { display: grid; gap: 1rem; grid-template-columns: repeat(2, 1fr); }
@@ -211,7 +228,10 @@
               <li>Multiple regression</li>
               <li>Qualtrics</li>
             </ul>
-            <a class="button" href="https://victoriaanabelm-hash.github.io/data-analytics-portfolio/projects/dissertation.html">Read the project</a>
+            <div class="actions">
+              <a class="button" href="projects/dissertation.html">Read the dissertation <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+              <a class="button secondary" href="assets/scattergraph-big-5.pdf">View scatter graph <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+            </div>
           </article>
 
           <article class="project">
@@ -223,7 +243,7 @@
               <li>Repeated-measures ANOVA</li>
               <li>Post hoc tests</li>
             </ul>
-            <a class="button" href="https://victoriaanabelm-hash.github.io/data-analytics-portfolio/projects/change-blindness.html">Read the project</a>
+            <a class="button" href="projects/change-blindness.html">See the full analysis <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
           </article>
 
         </div>
