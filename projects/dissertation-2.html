@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Big Five Personality Traits and Creative Behaviour | Victoria Martin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#f6f7f5; --surface:#fff; --ink:#1c2833; --muted:#55636e; --accent:#5a3e7d; --accent-dark:#432c5e; --line:#dde2e0; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:"Source Sans 3", Arial, sans-serif; font-size:1.1rem; line-height:1.6; }
+    h1,h2,h3 { font-family:"Bricolage Grotesque", Arial, sans-serif; line-height:1.2; margin:0 0 .5rem; }
+    h3 { font-size:1.15rem; margin-top:1.5rem; }
+    a { color:var(--accent); }
+    a:hover { color:var(--accent-dark); }
+    a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+    .wrap { max-width:860px; margin:0 auto; padding:0 1.5rem; }
+    header.top { border-bottom:1px solid var(--line); background:var(--surface); padding:1rem 0; }
+    header.top a { font-weight:600; text-decoration:none; }
+    header.top a:hover { text-decoration:underline; }
+    h1 { font-size:clamp(1.9rem,5vw,2.8rem); padding-top:2.5rem; }
+    .lead { font-size:1.25rem; color:var(--muted); margin:0 0 1rem; }
+    .tags { list-style:none; padding:0; margin:0 0 1rem; display:flex; flex-wrap:wrap; gap:.5rem; }
+    .tags li { background:#ece7f2; color:var(--accent-dark); border-radius:4px; padding:.15rem .6rem; font-size:.95rem; font-weight:600; }
+    section { padding:1.5rem 0; }
+    section h2 { font-size:1.5rem; }
+    p, li { max-width:68ch; }
+    .facts { display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); margin:0; padding:0; list-style:none; }
+    .facts li { background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:.9rem 1rem; max-width:none; }
+    .facts strong { display:block; font-family:"Bricolage Grotesque", Arial, sans-serif; font-size:1.5rem; color:var(--accent-dark); }
+    .table-scroll { overflow-x:auto; margin:.75rem 0 0; }
+    table { border-collapse:collapse; width:100%; background:var(--surface); font-size:1rem; }
+    th, td { border:1px solid var(--line); padding:.5rem .7rem; text-align:left; white-space:nowrap; }
+    th { background:#ece7f2; }
+    td.num, th.num { text-align:right; }
+    tr.sig td { background:#f3eef8; font-weight:600; }
+    caption { caption-side:top; text-align:left; font-weight:600; padding:.5rem 0; color:var(--ink); }
+    figure { margin:1rem 0 0; background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:1rem; }
+    figure img { max-width:100%; height:auto; display:block; }
+    figcaption { color:var(--muted); font-size:1rem; margin-top:.75rem; max-width:68ch; }
+    .note { color:var(--muted); font-size:1rem; }
+    .button { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:.6rem 1.2rem; border-radius:999px; max-width:none; }
+    .button:hover { background:var(--accent-dark); color:#fff; }
+    footer { border-top:1px solid var(--line); padding:1.5rem 0 2.5rem; color:var(--muted); font-size:.95rem; margin-top:1.5rem; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap"><a href="../index.html">&larr; Back to portfolio</a></div>
+  </header>
+
+  <main class="wrap">
+    <h1>Big Five Personality Traits and Creative Behaviour</h1>
+    <p class="lead">To what extent do the Big Five personality traits predict creativity among university students?</p>
+    <ul class="tags">
+      <li>Qualtrics</li>
+      <li>SPSS</li>
+      <li>Multiple regression</li>
+      <li>Cronbach&rsquo;s alpha</li>
+      <li>Descriptive statistics</li>
+    </ul>
+
+    <section>
+      <h2>At a glance</h2>
+      <ul class="facts">
+        <li><strong>23</strong>students in the final analysis</li>
+        <li><strong>R&sup2; = .57</strong>variance in creative behaviour explained</li>
+        <li><strong>&beta; = .94</strong>extraversion, the only significant predictor (p &lt; .001)</li>
+        <li><strong>4 of 5</strong>traits tested</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>The question</h2>
+      <p>Earlier research links openness to experience with creativity, but findings for the other four traits are mixed. This study asked whether openness, conscientiousness, extraversion and agreeableness predict everyday creative behaviour, such as creative writing, designing, performing or using humour. I expected openness to be the strongest predictor.</p>
+    </section>
+
+    <section>
+      <h2>Method</h2>
+      <p>This was a cross-sectional, correlational study. Students aged 18 or over were recruited through The Open University&rsquo;s SONA system and completed a short anonymous questionnaire in Qualtrics. The data was exported to SPSS for screening and analysis, with ethical approval in place before recruitment.</p>
+      <ul>
+        <li><strong>Personality:</strong> items adapted from the Mini-IPIP, on a 5-point agreement scale. Negatively worded items were reverse scored and averaged into a score for each trait.</li>
+        <li><strong>Creative behaviour:</strong> five items adapted from the Creative Achievement Questionnaire, rating how often people write creatively, design or build something new, make digital content, perform or speak in public, and use humour creatively.</li>
+        <li><strong>Analysis:</strong> descriptive statistics, reliability testing with Cronbach&rsquo;s alpha, then a standard multiple regression with all four traits entered together.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Results</h2>
+      <p>The regression model was statistically significant, F(4, 18) = 6.05, p = .003, R&sup2; = .574 (adjusted R&sup2; = .479). Extraversion was the only significant predictor: students who rated themselves as more extraverted reported more creative activity. Openness, conscientiousness and agreeableness did not make a significant contribution, so the prediction about openness was not supported.</p>
+
+      <h3>Participants</h3>
+      <p>25 students responded and 23 had complete data. Of those who gave their gender, 15 (65.2%) were female and 8 (34.8%) were male. Ages ranged from 19 to 53 (M = 30.14, SD = 8.33, n = 22).</p>
+
+      <h3>Descriptive statistics</h3>
+      <div class="table-scroll">
+        <table>
+          <caption>Table 1. Descriptive statistics (N = 23)</caption>
+          <thead><tr><th>Variable</th><th class="num">Min</th><th class="num">Max</th><th class="num">Mean</th><th class="num">SD</th></tr></thead>
+          <tbody>
+            <tr><td>Creative behaviour</td><td class="num">2.00</td><td class="num">3.80</td><td class="num">2.93</td><td class="num">0.63</td></tr>
+            <tr><td>Openness</td><td class="num">2.50</td><td class="num">5.00</td><td class="num">3.85</td><td class="num">0.73</td></tr>
+            <tr><td>Conscientiousness</td><td class="num">2.33</td><td class="num">5.00</td><td class="num">3.67</td><td class="num">0.66</td></tr>
+            <tr><td>Extraversion</td><td class="num">1.00</td><td class="num">5.00</td><td class="num">2.85</td><td class="num">1.10</td></tr>
+            <tr><td>Agreeableness</td><td class="num">1.50</td><td class="num">5.00</td><td class="num">3.41</td><td class="num">1.01</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure>
+        <svg viewBox="0 0 640 280" role="img" aria-labelledby="cb-title cb-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:'Source Sans 3',Arial,sans-serif">
+<title id="cb-title">Distribution of creative behaviour scores</title>
+<desc id="cb-desc">Bar chart of 23 participants' creative behaviour scores from 2.0 to 3.8. Scores of 2.8 and 3.8 were most common, each given by 4 participants.</desc>
+<line x1="40" y1="240.0" x2="630" y2="240.0" stroke="#dde2e0"/><text x="32" y="244.0" text-anchor="end" font-size="12" fill="#55636e">0</text><line x1="40" y1="185.0" x2="630" y2="185.0" stroke="#dde2e0"/><text x="32" y="189.0" text-anchor="end" font-size="12" fill="#55636e">1</text><line x1="40" y1="130.0" x2="630" y2="130.0" stroke="#dde2e0"/><text x="32" y="134.0" text-anchor="end" font-size="12" fill="#55636e">2</text><line x1="40" y1="75.0" x2="630" y2="75.0" stroke="#dde2e0"/><text x="32" y="79.0" text-anchor="end" font-size="12" fill="#55636e">3</text><line x1="40" y1="20.0" x2="630" y2="20.0" stroke="#dde2e0"/><text x="32" y="24.0" text-anchor="end" font-size="12" fill="#55636e">4</text><rect x="46.0" y="130.0" width="47.0" height="110.0" fill="#5a3e7d"/><text x="69.5" y="125.0" text-anchor="middle" font-size="13" fill="#1c2833">2</text><text x="69.5" y="260" text-anchor="middle" font-size="13" fill="#55636e">2.0</text><rect x="105.0" y="75.0" width="47.0" height="165.0" fill="#5a3e7d"/><text x="128.5" y="70.0" text-anchor="middle" font-size="13" fill="#1c2833">3</text><text x="128.5" y="260" text-anchor="middle" font-size="13" fill="#55636e">2.2</text><rect x="164.0" y="130.0" width="47.0" height="110.0" fill="#5a3e7d"/><text x="187.5" y="125.0" text-anchor="middle" font-size="13" fill="#1c2833">2</text><text x="187.5" y="260" text-anchor="middle" font-size="13" fill="#55636e">2.4</text><rect x="223.0" y="130.0" width="47.0" height="110.0" fill="#5a3e7d"/><text x="246.5" y="125.0" text-anchor="middle" font-size="13" fill="#1c2833">2</text><text x="246.5" y="260" text-anchor="middle" font-size="13" fill="#55636e">2.6</text><rect x="282.0" y="20.0" width="47.0" height="220.0" fill="#5a3e7d"/><text x="305.5" y="15.0" text-anchor="middle" font-size="13" fill="#1c2833">4</text><text x="305.5" y="260" text-anchor="middle" font-size="13" fill="#55636e">2.8</text><text x="364.5" y="260" text-anchor="middle" font-size="13" fill="#55636e">3.0</text><rect x="400.0" y="130.0" width="47.0" height="110.0" fill="#5a3e7d"/><text x="423.5" y="125.0" text-anchor="middle" font-size="13" fill="#1c2833">2</text><text x="423.5" y="260" text-anchor="middle" font-size="13" fill="#55636e">3.2</text><rect x="459.0" y="130.0" width="47.0" height="110.0" fill="#5a3e7d"/><text x="482.5" y="125.0" text-anchor="middle" font-size="13" fill="#1c2833">2</text><text x="482.5" y="260" text-anchor="middle" font-size="13" fill="#55636e">3.4</text><rect x="518.0" y="130.0" width="47.0" height="110.0" fill="#5a3e7d"/><text x="541.5" y="125.0" text-anchor="middle" font-size="13" fill="#1c2833">2</text><text x="541.5" y="260" text-anchor="middle" font-size="13" fill="#55636e">3.6</text><rect x="577.0" y="20.0" width="47.0" height="220.0" fill="#5a3e7d"/><text x="600.5" y="15.0" text-anchor="middle" font-size="13" fill="#1c2833">4</text><text x="600.5" y="260" text-anchor="middle" font-size="13" fill="#55636e">3.8</text>
+<text x="335" y="276" text-anchor="middle" font-size="13" fill="#1c2833">Creative behaviour score (1 to 5)</text>
+<text x="12" y="130" transform="rotate(-90 12 130)" text-anchor="middle" font-size="13" fill="#1c2833">Participants</text>
+</svg>
+        <figcaption>Figure 1. How creative behaviour scores were spread across the 23 students. Scores ran from 2.0 to 3.8, with no one reaching the top of the 5-point scale.</figcaption>
+      </figure>
+
+      <h3>Reliability</h3>
+      <div class="table-scroll">
+        <table>
+          <caption>Table 2. Internal consistency (Cronbach&rsquo;s alpha)</caption>
+          <thead><tr><th>Scale</th><th class="num">Items</th><th class="num">&alpha;</th></tr></thead>
+          <tbody>
+            <tr><td>Extraversion</td><td class="num">2</td><td class="num">.677</td></tr>
+            <tr><td>Agreeableness</td><td class="num">2</td><td class="num">.948</td></tr>
+            <tr><td>Openness</td><td class="num">2</td><td class="num">.308</td></tr>
+            <tr><td>Conscientiousness</td><td class="num">3</td><td class="num">.308</td></tr>
+            <tr><td>Creative behaviour</td><td class="num">5</td><td class="num">.489</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Several scales had low reliability, which limits how far the results can be trusted. See the limitations below.</p>
+
+      <h3>Regression results</h3>
+      <div class="table-scroll">
+        <table>
+          <caption>Table 3. Multiple regression predicting creative behaviour</caption>
+          <thead><tr><th>Predictor</th><th class="num">B</th><th class="num">SE</th><th class="num">&beta;</th><th class="num">t</th><th class="num">p</th><th class="num">95% CI for B</th><th class="num">VIF</th></tr></thead>
+          <tbody>
+            <tr><td>(Constant)</td><td class="num">2.429</td><td class="num">1.000</td><td class="num"></td><td class="num">2.43</td><td class="num">.026</td><td class="num">0.33 to 4.53</td><td class="num"></td></tr>
+            <tr><td>Openness</td><td class="num">0.038</td><td class="num">0.138</td><td class="num">.045</td><td class="num">0.28</td><td class="num">.783</td><td class="num">&minus;0.25 to 0.33</td><td class="num">1.08</td></tr>
+            <tr><td>Conscientiousness</td><td class="num">&minus;0.077</td><td class="num">0.158</td><td class="num">&minus;.081</td><td class="num">&minus;0.49</td><td class="num">.632</td><td class="num">&minus;0.41 to 0.25</td><td class="num">1.15</td></tr>
+            <tr class="sig"><td>Extraversion</td><td class="num">0.533</td><td class="num">0.111</td><td class="num">.935</td><td class="num">4.79</td><td class="num">&lt; .001</td><td class="num">0.30 to 0.77</td><td class="num">1.61</td></tr>
+            <tr><td>Agreeableness</td><td class="num">&minus;0.258</td><td class="num">0.125</td><td class="num">&minus;.414</td><td class="num">&minus;2.07</td><td class="num">.053</td><td class="num">&minus;0.52 to 0.00</td><td class="num">1.70</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">F(4, 18) = 6.05, p = .003, R&sup2; = .574, adjusted R&sup2; = .479. Highlighted row = significant predictor. All VIF values were below 2, so multicollinearity was not a concern.</p>
+
+      <h3>Checking the assumptions</h3>
+      <figure>
+        <img src="../assets/residuals-histogram.png" alt="Histogram of standardised regression residuals for creative behaviour, roughly bell shaped and centred on zero, with mean close to 0, SD 0.905 and N = 23" width="900" height="520">
+        <figcaption>Figure 2. Histogram of the regression residuals. They are roughly bell shaped and centred on zero, which suggests the normality assumption was reasonably met.</figcaption>
+      </figure>
+
+      <h3>Scatter graph</h3>
+      <figure>
+        <p><a class="button" href="../assets/scattergraph-big-5.pdf">Open the scatter graph (PDF)</a></p>
+        <figcaption>Figure 3. Scatter graph from the SPSS analysis.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>What it means</h2>
+      <p>Extraversion, not openness, was the clearest predictor of creative behaviour. One likely reason is the measure itself: several items, such as public speaking, performing, humour and digital content, are social activities, so more outgoing people may simply do more of them. The result does not show that extraversion causes creativity in every domain.</p>
+    </section>
+
+    <section>
+      <h2>Limitations and next steps</h2>
+      <ul>
+        <li><strong>Small sample.</strong> Only 23 students were analysed with four predictors in the model, so the estimates may be unstable.</li>
+        <li><strong>Low reliability.</strong> The openness, conscientiousness and creative behaviour scales had low alpha values, partly because they used only a few items.</li>
+        <li><strong>Neuroticism was not tested.</strong> A questionnaire design error left only one item for neuroticism, so it could not be scored. The study covers four of the five traits.</li>
+        <li><strong>Self-report and correlational.</strong> People rated themselves, and the design cannot show cause and effect.</li>
+      </ul>
+      <p>With more time I would recruit a larger, more varied sample, test neuroticism with a complete scale, and score creative domains separately, comparing social activities such as performing with solitary ones such as writing.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; 2026 Victoria Martin</div>
+  </footer>
+</body>
+</html>
