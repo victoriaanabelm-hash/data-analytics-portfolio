@@ -191,9 +191,35 @@
           <h1>Victoria Martin</h1>
           <p class="role">Data Analysis &amp; Research Portfolio</p>
           <p class="lead">Quantitative research, data analysis and statistical reporting.</p>
-        </div>
-        <img class="photo" src="images/profile.jpg" alt="Photo of Victoria Martin" width="220" height="220" onerror="this.style.display='none'">
-      </div>
+       <header>
+  <img src="IMG_9177.jpeg" alt="Photo of Victoria Martin" class="corner-photo">
+  <h1>Victoria Martin</h1>
+  <p>Data Analysis & Research Portfolio</p>
+  ...
+</header>
+          header {
+  position: relative;
+}
+
+.corner-photo {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .corner-photo {
+    width: 70px;
+    height: 70px;
+    top: 12px;
+    right: 12px;
+  }
+}
+      
 
       <section id="about" class="about">
         <h2>About me</h2>
